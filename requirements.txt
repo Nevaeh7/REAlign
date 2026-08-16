@@ -1,0 +1,9 @@
+torch>=2.10.0
+transformers>=5.6.0
+trl>=1.5.1
+peft>=0.18.1
+datasets>=4.8.4
+accelerate>=1.13.0
+sentencepiece>=0.2.1
+protobuf>=5.0,<7
+safetensors>=0.7.0

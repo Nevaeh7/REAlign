@@ -1,0 +1,42 @@
+# macOS and editors
+.DS_Store
+.AppleDouble
+.LSOverride
+.idea/
+.vscode/
+*~
+
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local datasets and downloaded archives
+/data/
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+
+# Models, adapters, checkpoints, and experiment outputs
+/outputs/
+/checkpoints/
+/models/
+/logs/
+/wandb/
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Hugging Face and application caches
+/.cache/
+/huggingface/
